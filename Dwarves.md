@@ -1,7 +1,7 @@
-
+Dwarves are unique, in that they seem to be native to both old and new Terrodim. While members escaped from old Terrodim through the portal, others were discovered on New Terrodim, with a long history here. Delvers into the deeps will find ancient, overgrown cities of the native dwarves, long since overrun by a plague the dwarves call simply "Skûlk"
 
 ***
-
+# Dwarf Origin Powers
 * Tall in Spirit
   * _You stand tall and proud, at least in the tales you tell in the tavern, and the statues you build_
   * You are 1.5 blocks tall
