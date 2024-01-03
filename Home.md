@@ -5,3 +5,4 @@ It was not to last, however, as the powerful magics unleashed on a daily basis w
 The peoples of Terrodim were decimated, their glorious constructions falling around them. Their greatest mages opened a portal in Terrodis, shepherding as many as they could save through, into a new world, to build a new life from the ashes of the old.
 
 That world is known to those survivors as New Terrodim.
+![2023-02-19_05 31 40](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/f531d87a-f9f0-4f8e-a147-37da9c70e9e7)
