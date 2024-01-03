@@ -6,3 +6,15 @@ The peoples of Terrodim were decimated, their glorious constructions falling aro
 
 That world is known to those survivors as New Terrodim.
 ![The landscape of the capital island](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/f531d87a-f9f0-4f8e-a147-37da9c70e9e7)
+
+
+***
+
+# Joining the Server
+
+
+***
+
+# Origins
+
+* [Dwarves](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Dwarves)
