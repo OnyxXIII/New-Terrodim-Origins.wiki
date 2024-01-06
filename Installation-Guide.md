@@ -42,7 +42,9 @@ If you'd like, you can rename your `Fabric` installation to something more descr
 6. Leave the `version`, `directory`, `resolution`, and `more options` alone to avoid breaking anything
 
 If you like our Terrodim icon, here's a version of it you can use:
+
 ![terrodim_icon](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/1e56f2c4-5eb4-44d8-b607-d396a9c3e897)
+
 
 # Adding the Server to your Minecraft Server List
 
