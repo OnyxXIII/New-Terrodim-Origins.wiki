@@ -1,6 +1,6 @@
 ## Mods
 
-These are all the mods that will be required to be in your "mods" folder (with a Fabric installation, as described here) in order to play on the server.
+These are all the mods that will be required to be in your "mods" folder (with a Fabric installation, as described [here](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Installation-Guide#installing-the-fabric-mod-loader)) in order to play on the server.
 You may be able to join the server without these mods, but if you do so, expect features to break, things to be weird, and possibly crash your game.
 
 Here are the mods we use on the server:
