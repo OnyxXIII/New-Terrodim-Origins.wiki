@@ -16,7 +16,7 @@ _You may be able to join the server without these mods, but if you do so, expect
 
 ## Installing the mods
 
-1. Download all of the mods in our mods list - you can find the list here.
+1. Download all of the mods in our mods list - you can find the list [here](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Mods-List).
    * Make sure you download the **1.19.2** versions
 2. Access your Minecraft data folder.
 3. Open the `mods` folder
