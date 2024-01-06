@@ -2,6 +2,8 @@ The New Terrodim server uses a few mods to make the experience work for everyone
 
 _You may be able to join the server without these mods, but if you do so, expect features to break, things to be weird, and possibly crash your game._
 
+# Installing the Server Mods
+
 ## Installing the Fabric mod loader
 
 1. Run Minecraft version **1.19.2**. You may need to create a new installation to do this. For more instructions on this process, see this [Minecraft article](https://help.minecraft.net/hc/en-us/articles/360034754852-Change-Game-Version-for-Minecraft-Java-Edition).
@@ -41,3 +43,15 @@ If you'd like, you can rename your `Fabric` installation to something more descr
 
 If you like our Terrodim icon, here's a version of it you can use:
 ![terrodim_icon](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/1e56f2c4-5eb4-44d8-b607-d396a9c3e897)
+
+# Adding the Server to your Minecraft Server List
+
+1. Run Minecraft (using your new Fabric installation)
+2. Open `Multiplayer`
+3. Click `Add Server`
+![add_server](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/56957fd6-2681-4b0f-a4d9-37d8a532f3ea)
+
+4. Enter the Server IP: `**135.148.136.134:25728**`  in the `Server Address` box
+5. Give the Server a friendly name you'll recognize in `Server Name`
+6. Make sure Server Resource Packs is set to **`Enabled`**
+![enabled](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/0978563f-a944-4a96-8098-97a45cbbfbce)
