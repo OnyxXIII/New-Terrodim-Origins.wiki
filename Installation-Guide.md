@@ -51,9 +51,11 @@ If you like our Terrodim icon, here's a version of it you can use:
 1. Run Minecraft (using your new Fabric installation)
 2. Open `Multiplayer`
 3. Click `Add Server`
+
 ![add_server](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/56957fd6-2681-4b0f-a4d9-37d8a532f3ea)
 
-4. Enter the Server IP: `**135.148.136.134:25728**`  in the `Server Address` box
+4. Enter the Server IP: `135.148.136.134:25728`  in the `Server Address` box
 5. Give the Server a friendly name you'll recognize in `Server Name`
 6. Make sure Server Resource Packs is set to **`Enabled`**
+
 ![enabled](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/0978563f-a944-4a96-8098-97a45cbbfbce)
