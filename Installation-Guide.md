@@ -34,6 +34,7 @@ If you'd like, you can rename your `Fabric` installation to something more descr
 4. Click `Edit`
 
 ![edit_install](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/fbe150a5-351b-497c-abc3-f82c39325c90)
+
 5. Add a friendly name, and - if you want - an icon you like. Then click `Save`
 ![rename_install](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/5d148ae5-f054-4f19-bc97-62e4cfb52c1e)
 6. Leave the `version`, `directory`, `resolution`, and `more options` alone to avoid breaking anything
