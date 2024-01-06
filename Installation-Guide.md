@@ -32,6 +32,7 @@ If you'd like, you can rename your `Fabric` installation to something more descr
 3. Click the kebab menu button on the `Fabric` installation
 ![options](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/43a048d8-6b6d-4ad1-94e9-4f69c472629d)
 4. Click `Edit`
+
 ![edit_install](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/fbe150a5-351b-497c-abc3-f82c39325c90)
 5. Add a friendly name, and - if you want - an icon you like. Then click `Save`
 ![rename_install](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/5d148ae5-f054-4f19-bc97-62e4cfb52c1e)
