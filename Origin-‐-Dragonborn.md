@@ -1,5 +1,6 @@
 The fearsome Dragonborn were well-known in old Terrodim, as they flew across the landscape, their majestic scales glinting in the sunlight. Their powerful builds and devastating fire-breath have served them well in New Terrodim. They have taken up habitation in a series of levitating islands, which - thanks to their leathery wings - only they can reach easily.
 
+![A Dragonborn Forge Island](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/1ce16085-1996-465a-b600-bf59a4f23854)
 
 ***
 
