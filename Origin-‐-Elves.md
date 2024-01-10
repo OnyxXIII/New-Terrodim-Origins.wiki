@@ -1,24 +1,28 @@
-Quick
-Your light feet are swifter than the average human.
-15% speed boost
-Nimble
-Your lithe athleticism allows you to briefly scale sheer surfaces
-gain the ability to climb up walls for 15 seconds
-What do your elf eyes see?
-Your highly enhanced eyesight sees just as well in the dark as in the light
-Permanent Night Vision - .5 strength
-Light on your feet
-Your natural dexterity makes you more able to absorb the force of a fall
-50% fall damage
-Master archer
-Expert skill with the bow sends your arrows to the right place to hurt your foes the worst
-+3.5 damage dealt with bows
-Combat Awareness
-You have mastered the art of keeping track of your foes, even when they are out of sight
-All hits cause the Glowing effect on enemies
-Pointy-eared sensibilities
-You prefer more cultured weapons, and cannot use axes
-Cannot attack with axes
-Steward of the wilds
-As a protector of wild things, you only eat that which can be regrown, and do not harm living creatures for your own sustenance
-Cannot eat meat
+Tall and noble, the various types of elves care for the groves and creatures of the high mountains, forests, and valleys; building their elegant structures throughout the lands they inhabit. Their values, interwoven with that of nature itself, endue them with the power and resolve to protect against all that might threaten to desecrate their sacred groves. They are nimble, regal, and masterful with the bow, but the eschew lesser weapons such as axes. They pursue the betterment of their allies while being a thorn in the side of their foes. 
+
+***
+# Elf Origin Powers
+* Master Archer
+  * _Expert skill with the bow sends your arrows true to their mark_
+  * +3.5 bonus damage with bows
+* Combat Awareness
+  * _You have mastered the art of keeping track of your foes, even when they are out of sight_
+  * Anything you hit receives the glowing effect
+* Nimble
+  * _Your lithe athleticism allows you to briefly scale sheer surfaces_
+  * Press G to gain the ability to climb up any block for 15 seconds. Hold shift and W to maintain climbing on the surface you're already on.
+* Light on your Feet
+  * _Your natural dexterity allows you to better absorb and deflect the force of a fall_
+  * 50% reduction in fall damage
+* Quick
+  * _Your light feet are swifter than the average human_
+  * 15% increase in movement speed
+* What do your elf eyes see?
+  * _Your highly enhanced eyesight sees just as well in the dark as in the light_
+  * Permanent half-strength night vision
+* Pointy-eared sensibilities
+  * _You prefer more cultured weapons, and will not use axes_
+  * Cannot attack with axes (can still use axes to break blocks)
+* Steward of the wilds
+  * _As a protector of wild things, you only eat that which can be regrown, and do not harm living creatures for your own sustenance_
+  * Cannot eat meat
