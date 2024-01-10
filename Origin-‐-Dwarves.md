@@ -1,5 +1,7 @@
 Dwarves are unique, in that they seem to be native to both old and new Terrodim. While members escaped from old Terrodim through the portal, others were discovered on New Terrodim, with a long history here. Delvers into the deeps will find ancient, overgrown cities of the native dwarves, long since overrun by a plague the dwarves call simply "Skûlk"
 
+![Dwarven underground farms](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/ba8ddb5b-1426-46d7-8d20-d3f5889c6fae)
+
 ***
 # Dwarf Origin Powers
 * Tall in Spirit
