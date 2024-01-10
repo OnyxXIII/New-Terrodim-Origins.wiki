@@ -19,3 +19,7 @@ That world is known to those survivors as New Terrodim.
 # Origins
 * [Dragonborn](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin---Dragonborn)
 * [Dwarves](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin---Dwarves)
+* [Elves](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin-‐-Elves)
+* [Fauns](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin-‐-Fauns)
+* [Naga](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin-‐-Naga)
+* [Wharf Rats](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Origin-‐-Wharf-Rats)
