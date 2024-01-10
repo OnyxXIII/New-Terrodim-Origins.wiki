@@ -1,6 +1,9 @@
 Tall and noble, the various types of elves care for the groves and creatures of the high mountains, forests, and valleys; building their elegant structures throughout the lands they inhabit. Their values, interwoven with that of nature itself, endue them with the power and resolve to protect against all that might threaten to desecrate their sacred groves. They are nimble, regal, and masterful with the bow, but the eschew lesser weapons such as axes. They pursue the betterment of their allies while being a thorn in the side of their foes. 
 
 The elves have spread far and wide through New Terrodim, and have formed a number of nations and kingdoms. These include, but are not limited to; Ridge Elves, Wood Elves, High Elves, Night Elves, Dark Elves, and Grey Elves.
+
+![An Elven Settlement](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/afbe7b58-3ba9-4c7d-9a43-50dae66b6f12)
+
 ***
 # Elf Origin Powers
 * Master Archer
