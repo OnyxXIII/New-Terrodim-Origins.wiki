@@ -1,3 +1,8 @@
+
+![A Rare Naga Settlement/Garden with access for surface-dwellers](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/5d5af643-7304-4e5a-b384-c63c120ece3f)
+
+***
+
 Naga Song
 You can weave an enchantment into a song of your people, causing nearby foes to become friendly, and draw towards you in a trance
 cause all mobs in the area to become passive and move toward you
