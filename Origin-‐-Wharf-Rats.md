@@ -1,3 +1,8 @@
+
+![A Wharf Rat Trading Colony](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/1c37bc70-a671-4fcc-b458-6fcc7fea1a3a)
+
+***
+
 Diminutive
 Your small frame can be a benefit or a detriment at times
 You are one block tall
