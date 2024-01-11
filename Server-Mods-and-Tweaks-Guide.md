@@ -50,6 +50,11 @@ This is especially handy for terracotta, half of which comes pre-dyed.
 
 This tweak allows blackstone to be used in any recipe where cobblestone can be used. This isn't typically practical for an overworld native, but will be very handy in a pinch in the Nether, or for someone who has elected to spend most of their time in the Nether (Dragonborn are especially suited to this environment)
 
+### Origins
+
+* Mana Crystal
+A craftable custom item, Mana Crystals are used to empower the spells of the Wizard. They are craftable for all players, to enable users to craft them to trade with the Wizard.
+
 # Custom Drops
 
 Using another couple Tweaks from the excellent [Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/) site, both mobs and players will sometimes drop heads with their skins on them when killed by another player.
