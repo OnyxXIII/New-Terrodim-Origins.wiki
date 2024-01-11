@@ -35,10 +35,13 @@ We have made a few tweaks to crafting recipes, for ease of use, and to support s
 ### VanillaTweaks
 We have implemented two minor tweaks from the Vanilla Tweaks pack to improve playability.
 * Universal Dyeing
+
 ![Universal Dyeing](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/233a0035-6277-4621-898a-6041227332af)
+
 This tweak allows the typical dye recipe (one dye surrounded by 8 of a dyeable block) to be applied to already-dyed blocks, allowing you to re-dye items that are the wrong color.
 This is especially handy for terracotta, half of which comes pre-dyed.
 * Blackstone Cobblestone
+
 ![blackstone cobblestone](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/22f2e604-a341-4c6d-a8cc-ed6080df8715)
 
 This tweak allows blackstone to be used in any recipe where cobblestone can be used. This isn't typically practical for an overworld native, but will be very handy in a pinch in the Nether, or for someone who has elected to spend most of their time in the Nether (Dragonborn are especially suited to this environment)
