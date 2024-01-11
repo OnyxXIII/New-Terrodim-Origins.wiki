@@ -61,7 +61,10 @@ Press Left-Shift to dismount from the ship.
 
 ### Repairs
 
+Ships will take damage like any other entity in Minecraft. When they reach 0 health, they will sink to the bottom of the water. If the inventory is empty, they will eventually despawn.
+If there are items in the inventory, the shipwreck will remain at the bottom to be looted.
 
+The repair system is not yet implemented.
 
 ### Dismounting
 
