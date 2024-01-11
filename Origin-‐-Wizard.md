@@ -1,3 +1,8 @@
+When the greatest sages of Terrodim opened a portal to a new world, they knew that it would not remain stable if they went through it. In order to ensure as many people were evacuated as possible, many of Terrodim's finest mages remained until the very last moment, then sealed the portal.
+
+No one in New Terrodim knows if those mages survived.
+
+But their teachings did. Young apprentices of those great mages, the Wizards of New Terrodim prefer the comforts of their towers and dungeons and libraries to the wild outdoors. However, in order to unlock the magical secrets of their predecessors, they must venture out and obtain fantastic materials, perform daring experiments, and discover all there is to know about this world.
 
 ***
 # Wizard Origin Powers
