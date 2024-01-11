@@ -26,7 +26,7 @@ But their teachings did. Young apprentices of those great mages, the Wizards of 
   * _You are an elderly wizard, nonmagical sources of damage hit twice as hard_
   * Take 200% damage from all sources except magic
 * Studious
-  * _Due to your dedication to the arts, you have not learned to use nonmagical weapons. As such, you are unable to use any nonmagical weapon_
+  * _Due to your dedication to the arts, you have not learned to use weapons without magical aid. As such, you are unable to use any nonmagical weapon or armor_
   * Wizards can only wield golden swords. They are also unable to wear armor, except for magical trinkets they can craft, which are designed to enhance the power of their Mage Armor cantrip via enchantments.
 * Unused to Manual Labour
   * _You are an elderly wizard, and not used to long hours in a mine_
