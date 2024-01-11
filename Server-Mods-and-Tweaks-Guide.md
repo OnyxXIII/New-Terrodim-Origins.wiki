@@ -49,5 +49,7 @@ This is especially handy for terracotta, half of which comes pre-dyed.
 ![blackstone cobblestone](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/22f2e604-a341-4c6d-a8cc-ed6080df8715)
 
 This tweak allows blackstone to be used in any recipe where cobblestone can be used. This isn't typically practical for an overworld native, but will be very handy in a pinch in the Nether, or for someone who has elected to spend most of their time in the Nether (Dragonborn are especially suited to this environment)
+
 # Custom Drops
+
 Using another couple Tweaks from the excellent [Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/) site, both mobs and players will sometimes drop heads with their skins on them when killed by another player.
