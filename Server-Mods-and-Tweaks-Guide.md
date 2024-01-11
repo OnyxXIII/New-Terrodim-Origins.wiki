@@ -29,11 +29,15 @@ For Naga, that means beds can be built underwater, allowing them to breathe and 
 
 For everyone else, it means anything can be placed underwater, allowing for awesome details on your underwater builds!
 
+# Custom Nether Portals
+A Tweak from the excellent [Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/) site, Custom Nether Portals allows us to build portals of any shape and size (within limits)
+Also from Vanilla tweaks, we have a datapack which prevents Endermen from picking up blocks.
+
 # Custom Crafting Tweaks
 We have made a few tweaks to crafting recipes, for ease of use, and to support some of the Origins setup.
 
 ### VanillaTweaks
-We have implemented two minor tweaks from the Vanilla Tweaks pack to improve playability.
+We have implemented two minor tweaks from the [Vanilla Tweaks](https://vanillatweaks.net/picker/crafting-tweaks/) pack to improve playability.
 * Universal Dyeing
 
 ![Universal Dyeing](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/233a0035-6277-4621-898a-6041227332af)
@@ -46,3 +50,4 @@ This is especially handy for terracotta, half of which comes pre-dyed.
 
 This tweak allows blackstone to be used in any recipe where cobblestone can be used. This isn't typically practical for an overworld native, but will be very handy in a pinch in the Nether, or for someone who has elected to spend most of their time in the Nether (Dragonborn are especially suited to this environment)
 # Custom Drops
+Using another couple Tweaks from the excellent [Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/) site, both mobs and players will sometimes drop heads with their skins on them when killed by another player.
