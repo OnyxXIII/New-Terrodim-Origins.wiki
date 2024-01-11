@@ -22,6 +22,8 @@ We also have a gamerule enabled that requires a smaller percentage of players to
 # Smallships
 We use Talhanation's excellent [Smallships](https://www.curseforge.com/minecraft/mc-mods/small-ships) mod to add mid-sized sailing craft to our world. This allows for faster, more relaxing, and more scenic ocean travel; which is great, since we're based around an island!
 
+Check out our page on [Smallships](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Mods-‐-Smallships-Guide) for help with this mod!
+
 # Towelette
 The [Towelette](https://www.curseforge.com/minecraft/mc-mods/towelette) mod is a necessary one for Naga players, but it's handy for everyone else, too! It allows you to waterlog (or lava-log) any block in the game that doesn't take up a full block of space!
 
