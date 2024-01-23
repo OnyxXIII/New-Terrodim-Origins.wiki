@@ -12,7 +12,7 @@ That world is known to those survivors as New Terrodim.
 
 # Joining the Server
 
-* [Join the Discord channel](https://discord.com/channels/123993135859630080/1026357405115764786)
+* Join the #the-farlands Discord channel
 * [Install our mods and join the server](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Getting-Started-‐-Installation-Guide)
 * [Familiarizing Yourself with the Server Mods](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Mods-‐-Server-Mods-and-Tweaks-Guide)
 ***
