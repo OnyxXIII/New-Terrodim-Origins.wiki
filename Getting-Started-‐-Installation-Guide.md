@@ -6,18 +6,18 @@ _You may be able to join the server without these mods, but if you do so, expect
 
 ## Installing the Fabric mod loader
 
-1. Run Minecraft version **1.19.2**. You may need to create a new installation to do this. For more instructions on this process, see this [Minecraft article](https://help.minecraft.net/hc/en-us/articles/360034754852-Change-Game-Version-for-Minecraft-Java-Edition).
+1. Run Minecraft version **1.20.1**. You may need to create a new installation to do this. For more instructions on this process, see this [Minecraft article](https://help.minecraft.net/hc/en-us/articles/360034754852-Change-Game-Version-for-Minecraft-Java-Edition).
    * Note: After this step, you will never need this installation again, so you can delete the installation after this.
 2. Quit the Game
 3. Navigate to [fabricmc.net](fabricmc.net) and install the installer version applicable to your OS.
-4. Run the installer (with admin permissions, if needed) to install Fabric for **1.19.2**
+4. Run the installer (with admin permissions, if needed) to install Fabric for **1.20.1**
 5. Open the Minecraft launcher again, and run the new `Fabric` installation.
 6. Quit the Game
 
 ## Installing the mods
 
 1. Download all of the mods in our mods list - you can find the list [here](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Mods-List).
-   * Make sure you download the **1.19.2** versions
+   * Make sure you download the **1.20.1** versions
 2. [Access your Minecraft data folder.](https://answers.microsoft.com/en-us/windows/forum/all/how-do-i-find-minecraft-files/ddbd2f25-2c90-457f-9ecf-d371525e8f58)
 3. Open the `mods` folder
 4. Drag all of the mods you downloaded into the mods folder
