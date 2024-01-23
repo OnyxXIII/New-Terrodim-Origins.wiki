@@ -58,4 +58,4 @@ If you like our Terrodim icon, here's a version of it you can use:
 5. Give the Server a friendly name you'll recognize in `Server Name`
 6. Make sure Server Resource Packs is set to **`Enabled`**
 
-![enabled](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/0978563f-a944-4a96-8098-97a45cbbfbce)
+![Enabled](https://github.com/OnyxXIII/New-Terrodim-Origins/assets/12613477/06d8a4bd-aa39-45a1-b2f4-463b3180e574)
