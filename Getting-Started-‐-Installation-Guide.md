@@ -9,7 +9,7 @@ _You may be able to join the server without these mods, but if you do so, expect
 1. Run Minecraft version **1.20.1**. You may need to create a new installation to do this. For more instructions on this process, see this [Minecraft article](https://help.minecraft.net/hc/en-us/articles/360034754852-Change-Game-Version-for-Minecraft-Java-Edition).
    * Note: After this step, you will never need this installation again, so you can delete the installation after this.
 2. Quit the Game
-3. Navigate to [fabricmc.net](fabricmc.net) and install the installer version applicable to your OS.
+3. Navigate to [fabricmc.net](https://fabricmc.net/) and install the installer version applicable to your OS.
 4. Run the installer (with admin permissions, if needed) to install Fabric for **1.20.1**
 5. Open the Minecraft launcher again, and run the new `Fabric` installation.
 6. Quit the Game
