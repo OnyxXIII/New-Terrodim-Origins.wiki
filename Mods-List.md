@@ -4,7 +4,8 @@ These are all the mods that will be required to be in your "mods" folder (with a
 You may be able to join the server without these mods, but if you do so, expect features to break, things to be weird, and possibly crash your game.
 
 Here's a .zip of my mods folder, with versions tested to work on my machine.
-[mods.zip](https://github.com/OnyxXIII/New-Terrodim-Origins/files/14027607/mods.zip)
+[mods.zip](https://github.com/OnyxXIII/New-Terrodim-Origins/files/14154257/mods.zip)
+
 
 Here are the mods we use on the server:
 
