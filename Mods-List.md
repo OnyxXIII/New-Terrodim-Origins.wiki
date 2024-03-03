@@ -3,11 +3,12 @@
 These are all the mods that will be required to be in your "mods" folder (with a Fabric installation, as described [here](https://github.com/OnyxXIII/New-Terrodim-Origins/wiki/Installation-Guide#installing-the-fabric-mod-loader)) in order to play on the server.
 You may be able to join the server without these mods, but if you do so, expect features to break, things to be weird, and possibly crash your game.
 
+### Working .zip (drag and drop) of all mods
 Here's a .zip of my mods folder, with versions tested to work on my machine.
 [mods.zip](https://github.com/OnyxXIII/New-Terrodim-Origins/files/14474360/mods.zip)
 (Updated 3-3-24)
 
-
+### List of Mods with Download Links
 Here are the mods we use on the server:
 
 Basic Weapons adds a few new weapon types to the game.
