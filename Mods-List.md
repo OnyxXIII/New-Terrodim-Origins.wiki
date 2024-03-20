@@ -5,8 +5,8 @@ You may be able to join the server without these mods, but if you do so, expect 
 
 ### Working .zip (drag and drop) of all mods
 Here's a .zip of my mods folder, with versions tested to work on my machine.
-[mods.zip](https://github.com/OnyxXIII/New-Terrodim-Origins/files/14474360/mods.zip)
-(Updated 3-3-24)
+[mods.zip](https://github.com/OnyxXIII/New-Terrodim-Origins/files/14669893/mods.zip)
+(Updated 3-20-24)
 
 ### List of Mods with Download Links
 Here are the mods we use on the server:
